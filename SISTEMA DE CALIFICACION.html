@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistema de Calificaciones</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="CONFIGURACION GENERAL.CSS">
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <nav class="navbar navbar-dark bg-primary">
+        <div class="container">
+            <span class="navbar-brand mb-0 h1">
+                Sistema de Calificaciones
+            </span>
+        </div>
+    </nav>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container mt-4">
+
+        <!-- ENCABEZADO -->
+        <div class="text-center mb-4">
+            <h1>Registro de Estudiantes</h1>
+            <p class="text-muted">
+                Sistema web para registrar y calcular calificaciones
+            </p>
+        </div>
+
+
+        <!-- FORMULARIO -->
+        <div class="card shadow mb-4">
+
+            <div class="card-header bg-primary text-white">
+                <h4 class="mb-0">Agregar estudiante</h4>
+            </div>
+
+            <div class="card-body">
+
+                <form id="formularioEstudiante">
+
+                    <div class="row">
+
+                        <!-- NOMBRE -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="nombre" class="form-label">
+                                Nombre completo
+                            </label>
+
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="nombre"
+                                placeholder="Ingrese el nombre"
+                                required>
+
+                        </div>
+
+
+                        <!-- CARNÉ -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="carnet" class="form-label">
+                                Carné
+                            </label>
+
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="carnet"
+                                placeholder="Ejemplo: 001-2026"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="row">
+
+                        <!-- PRIMER PARCIAL -->
+                        <div class="col-md-4 mb-3">
+
+                            <label for="parcial1" class="form-label">
+                                Primer parcial
+                            </label>
+
+                            <input
+                                type="number"
+                                class="form-control"
+                                id="parcial1"
+                                min="0"
+                                max="100"
+                                required>
+
+                        </div>
+
+
+                        <!-- SEGUNDO PARCIAL -->
+                        <div class="col-md-4 mb-3">
+
+                            <label for="parcial2" class="form-label">
+                                Segundo parcial
+                            </label>
+
+                            <input
+                                type="number"
+                                class="form-control"
+                                id="parcial2"
+                                min="0"
+                                max="100"
+                                required>
+
+                        </div>
+
+
+                        <!-- TERCER PARCIAL -->
+                        <div class="col-md-4 mb-3">
+
+                            <label for="parcial3" class="form-label">
+                                Tercer parcial
+                            </label>
+
+                            <input
+                                type="number"
+                                class="form-control"
+                                id="parcial3"
+                                min="0"
+                                max="100"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- BOTÓN -->
+                    <div class="text-end">
+
+                        <button
+                            type="submit"
+                            class="btn btn-success">
+
+                            Registrar estudiante
+
+                        </button>
+
+                        <button
+                            type="reset"
+                            class="btn btn-secondary">
+
+                            Limpiar
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <!-- TABLA -->
+        <div class="card shadow">
+
+            <div class="card-header bg-dark text-white">
+                <h4 class="mb-0">
+                    Estudiantes registrados
+                </h4>
+            </div>
+
+            <div class="card-body">
+
+                <div class="table-responsive">
+
+                    <table class="table table-bordered table-hover">
+
+                        <thead class="table-primary">
+
+                            <tr>
+
+                                <th>#</th>
+                                <th>Nombre</th>
+                                <th>Carne</th>
+                                <th>Parcial 1</th>
+                                <th>Parcial 2</th>
+                                <th>Parcial 3</th>
+                                <th>Promedio</th>
+                                <th>Estado</th>
+                                <th>Acción</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="tablaEstudiantes">
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="bg-primary text-white text-center mt-5 p-3">
+
+        <p class="mb-0">
+            Sistema de Calificaciones © 2026
+        </p>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- JavaScript propio -->
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
